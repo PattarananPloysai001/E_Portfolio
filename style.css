@@ -1,0 +1,583 @@
+/* =========================
+   1. RESET + BASE
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
+.navbar {
+  background: linear-gradient(90deg, #0ea5e9, #1e3a8a);
+  color: white;
+  position: relative;
+  z-index: 999;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin: 0;
+}
+
+/* nav */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.active {
+  border-bottom: 2px solid white;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* language */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lang-switch button {
+  padding: 4px 8px;
+  border: none;
+  background: white;
+  color: #1e3a8a;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* =========================
+   3. BANNER
+========================= */
+.banner {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+/* =========================
+   4. HERO
+========================= */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: #e0f2fe;
+}
+
+/* =========================
+   5. LAYOUT (ใช้กับ INDEX)
+========================= */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   6. ABOUT PAGE LAYOUT
+========================= */
+.container.about-layout {
+  grid-template-columns: 1fr 2fr;
+}
+
+/* =========================
+   7. CARD
+========================= */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   8. PROFILE
+========================= */
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 100%;
+  max-width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto 15px;
+  border: 4px solid #0ea5e9;
+}
+
+/* profile index */
+.profile-home {
+  text-align: center;
+}
+
+.profile-home img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   9. INFO SECTION
+========================= */
+.info h3 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  border-left: 4px solid #0ea5e9;
+  padding-left: 8px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* experience */
+.experience {
+  list-style: none;
+  padding-left: 0;
+}
+
+.experience li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.experience li i {
+  color: #0ea5e9;
+  min-width: 20px;
+}
+
+/* skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #e0f2fe;
+  padding: 6px 10px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+/* =========================
+   10. BUTTON
+========================= */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #0ea5e9;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #1e3a8a;
+}
+
+/* =========================
+   11. VISITOR
+========================= */
+.visitor {
+  text-align: center;
+}
+
+.visitor p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0ea5e9;
+}
+
+/* =========================
+   12. FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e3a8a;
+  color: white;
+  margin-top: 30px;
+}
+
+/* =========================
+   13. RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .container.about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-img {
+    height: 150px;
+  }
+}
+:root {
+  --primary: #1e88e5;        /* ฟ้าหลัก */
+  --primary-dark: #1565c0;   /* ฟ้าเข้ม */
+  --accent: #42a5f5;         /* ฟ้าอ่อน */
+  --bg: #f4f9ff;             /* พื้นหลัง */
+  --card: #ffffff;
+  --text: #1f2d3d;
+  --muted: #6b7b8c;
+  --shadow: 0 10px 25px rgba(30,136,229,0.15);
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 15px 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #dbefff;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+.hero h2 {
+  color: var(--primary-dark);
+  font-size: 2.2rem;
+}
+
+/* =========================
+   CARD
+========================= */
+.container {
+  width: 90%;
+  margin: 30px auto;
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--primary);
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+}
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+.profile-home img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid var(--primary);
+  object-fit: cover;
+}
+
+/* =========================
+   INPUT
+========================= */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #cfe3f5;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(30,136,229,0.3);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--primary-dark);
+  color: white;
+  margin-top: 40px;
+}
+.card img {
+  width: 100%;
+  max-width: 240px;
+  height: 240px;        /* 🔥 คุมความสูงตรง ๆ */
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.day {
+  background: #e3f2fd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.day:hover {
+  background: #bbdefb;
+  transform: scale(1.05);
+}
+
+.day.header {
+  background: #1e88e5;
+  color: white;
+  font-weight: bold;
+}
+.achievement {
+  list-style: none;
+  padding: 0;
+}
+
+.achievement li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #d0e6ff;
+  font-size: 15px;
+}
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.img-box {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(30,136,229,0.15);
+  transition: 0.3s;
+}
+
+.img-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.img-box:hover {
+  transform: scale(1.05);
+}
+.contact-card {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  border-left: 6px solid #1e88e5;
+}
+
+.contact-info p {
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.contact-card h3 {
+  color: #1565c0;
+}
+
+.contact-card hr {
+  border: none;
+  border-top: 1px solid #d0e6ff;
+  margin: 15px 0;
+}
+.social-contact {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.social-btn i {
+  font-size: 18px;
+}
+
+/* LINE */
+.social-btn.line {
+  background: #06C755;
+}
+
+.social-btn.line:hover {
+  background: #05b14a;
+}
+
+/* WhatsApp */
+.social-btn.whatsapp {
+  background: #25D366;
+}
+
+.social-btn.whatsapp:hover {
+  background: #1ebe57;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.admin-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #cfe3ff;
+  border-radius: 8px;
+}
+.btn-danger {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.comment-box {
+  margin-top: 10px;
+  display: flex;
+  gap: 5px;
+}
+
+.comment-box input {
+  flex: 1;
+  padding: 6px;
+}
